@@ -1,4 +1,4 @@
-# 👧 Halo aku Riatunisa
+# 👧 Halo aku Riatunnisa
 
 <br/>
 <div align="center">
